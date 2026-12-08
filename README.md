@@ -50,11 +50,15 @@ NumPy • Pandas
 
 SQL Server
 
-**⚙️ Tools & Platforms**
+**🧰 Development Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker" />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,postman,slack,git,github,docker" />
 </p>
+
+**🤖 AI Assistants**
+
+ChatGPT • Claude • Antigravity
 
 ---
 
